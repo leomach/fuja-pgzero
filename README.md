@@ -48,17 +48,17 @@ Antes de rodar o jogo, instale o Python 3.8+ e a biblioteca Pygame Zero.
 
 Clone ou baixe este repositório:
 
-```git clone https://github.com/seu-usuario/fuja.git```
+```git clone https://github.com/leomach/fuja-pgzero.git```
 
 ### Acesse a pasta do projeto
 
-```cd fuja```
+```cd fuja-pgzero```
 
 Certifique-se de que as imagens e sons estão na pasta correta (images/ e sounds/).
 
 ### Execute o jogo com
 
-```pgzrun jogo.py```
+```pgzrun my_program.py```
 
 ## 🎯 Como Jogar
 
@@ -90,7 +90,7 @@ Pressione ESC para voltar ao menu.
 
 ## 📁 Estrutura do Projeto
 
-    fuja/
+    fuja-pgzero/
     │
     ├── my_program.py         # Código principal do jogo
     ├── images/               # Pasta com sprites e botões
